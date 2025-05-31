@@ -33,7 +33,7 @@ CICD(GitHub actions, Jenkins, Gitlab, Kafka)
 
 - 📫 How to reach me: ...
   
-  👨 [Linkedin](https://www.linkedin.com/in/zayn-ul-abdin-b0b576b1/)   ✉️ [Gmail](zaynulabdin313@gmail.com) 👨 [Twitter](https://x.com/zaynkorai) 
+  👨 [Linkedin](https://www.linkedin.com/in/zayn-ul-abdin-b0b576b1/)  👨 [Twitter](https://x.com/zaynkorai) 
 
 <!--
 **zaynkorai/zaynkorai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
