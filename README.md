@@ -2,14 +2,14 @@
 
 #### Gald to see you here!
 
-I am experienced in Software Development(Backends, Golang, Nodejs, Cloud). Passionate about Development, Systems Reliability, Infrastructure automation, DevOps and Scalable architectures. Always have a keen interest automating boring stuff.
+I am experienced in Software Development(Backends, Golang, Nodejs, Cloud). Passionate about Development, Infrastructure automation, DevOps and Scalable architectures. Always have a keen interest automating boring stuff.
 
 
 - 🔭 I’m currently working on ...
 
 Industry: Cloud Software Engineering Building backend and tools for Internal Cloud Automation, which helps to manage and automate day to day cloud 
 
-Past Industry: Contactless Payments 
+Past Industry: Fintech - Contactless Payments 
 
 As Software Engineering Consultant at MagicCube USA 2021-2023. 
 
@@ -21,7 +21,7 @@ Sudo Consultants, UAE 2021- current
 
 Software Engineering
 Building backend for Internal Cloud Automation, which helps to manage and automate day to day cloud management and eliminates toil by 60%.
-Golang, Postgres, Mongo, Redis, APache Kafka
+Golang, Postgres, Mongo, Redis, Apache Kafka
 System Design, RESTful API
 Linux, AWS, Terraform, 
 CICD(GitHub actions, Jenkins, Gitlab, Kafka)
