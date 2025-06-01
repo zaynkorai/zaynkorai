@@ -2,38 +2,30 @@
 
 #### Gald to see you here!
 
-I am experienced in Software Development(Backends, Golang, Nodejs, Cloud). Passionate about Development, Infrastructure automation, DevOps and Scalable architectures. Always have a keen interest automating boring stuff.
+I'm a Software Engineer specializing in backend development and cloud automation. I build scalable systems using Go, Node.js, and cloud technologies. I love automating repetitive tasks and creating tools that make developers' lives easier.
+
+**What I'm working on now:**
+Building internal cloud automation tools that reduce manual work by 60%. These tools help teams manage daily cloud operations without the hassle.
+
+**Current Role - Sudo Consultants, UAE (2021-present):**
+- Developing backend systems for cloud automation
+- Working with Go, PostgreSQL, MongoDB, Redis, and Apache Kafka
+- Designing RESTful APIs and system architecture
+- Setting up CI/CD pipelines with GitHub Actions, and GitLab
+
+**Previous Experience - MagicCube USA (2021-2023):**
+Software Engineering Consultant in the fintech space, focusing on contactless payments. Built robust RESTful APIs for smartphone payment terminals using Go.
+- Working with Go, PostgreSQL, MongoDB, Redis, and Apache Kafka
+
+**Technologies I work with:**
+- **Languages:** Go, Node.js, JavaScript
+- **Databases:** PostgreSQL, MongoDB, Redis, MySQL
+- **Tools:** Docker, Kubernetes, GitHub Actions, GitLab
+- **Other:** Apache Kafka, RabbitMQ, ElasticSearch, Linux
 
 
-- 🔭 I’m currently working on ...
-
-Industry: Cloud Software Engineering Building backend and tools for Internal Cloud Automation, which helps to manage and automate day to day cloud 
-
-Past Industry: Fintech - Contactless Payments 
-
-As Software Engineering Consultant at MagicCube USA 2021-2023. 
-
-Designing and developing easy to use, robust, and concise RESTful API for smartphone terminals using Golang.
-Skills: Jenkins · Systems Design · FinTech · Go (Programming Language) · MongoDB
-
-Sudo Consultants, UAE 2021- current
-
-
-Software Engineering
-Building backend for Internal Cloud Automation, which helps to manage and automate day to day cloud management and eliminates toil by 60%.
-Golang, Postgres, Mongo, Redis, Apache Kafka
-System Design, RESTful API
-Linux, AWS, Terraform, 
-CICD(GitHub actions, Jenkins, Gitlab, Kafka)
-
-- 🔭Past workings ...
-
-  - Deployments and Support (AWS, GCP, Azure, CI/CD, GitOps/ Dev Productivity, Logging, Monitoring, Provisioning, Secrets Management, Config Management)
-  - Other Tools and Platforms (ElasticSearch(ELK), Mysql, Redis, RabbitMQ, Nodejs Microservices, Java and GO)
-
-- 📫 How to reach me: ...
-  
-  👨 [Linkedin](https://www.linkedin.com/in/zayn-ul-abdin-b0b576b1/)  👨 [Twitter](https://x.com/zaynkorai) 
+**Let's connect:**
+👨 [LinkedIn](https://www.linkedin.com/in/zayn-ul-abdin-b0b576b1/) | 👨 [Twitter](https://x.com/zaynkorai)
 
 <!--
 **zaynkorai/zaynkorai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
