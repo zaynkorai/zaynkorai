@@ -2,6 +2,7 @@
 
 #### Gald to see you here!
 
+<!--
 I'm a Software Engineer specializing in backend development and cloud automation. I build scalable systems using Go, Node.js, and cloud technologies. I love automating repetitive tasks and creating tools that make developers' lives easier.
 
 **What I'm working on now:**
@@ -22,7 +23,7 @@ Software Engineering Consultant in the fintech space, focusing on contactless pa
 - **Databases:** PostgreSQL, MongoDB, Redis, MySQL
 - **Tools:** Docker, Kubernetes, GitHub Actions, GitLab
 - **Other:** Apache Kafka, RabbitMQ, ElasticSearch, Linux
-
+-->
 
 **Let's connect:**
 👨 [LinkedIn](https://www.linkedin.com/in/zayn-ul-abdin-b0b576b1/) | 👨 [Twitter](https://x.com/zaynkorai)
